@@ -14,13 +14,9 @@ math_func:
 
    # this moves first passed argument from the %rdi register to the %rcx register
    movq %rdi, %rcx 
-	 # write here what would move the second argument to the register %rdx
-   ????????????????
-   # calculate j - i
-   ???????????????? 
-   # at the end of the function %rax should contain the result of the function
-	 ????????????????
-   #function exits
+   movq %rsi, %rdx
+   subq %rcx, %rdx
+   movq %rdx, %rax
 	 movq %rbp, %rsp
    popq %rbp 
    ret
